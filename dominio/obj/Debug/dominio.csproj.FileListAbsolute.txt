@@ -1,0 +1,6 @@
+C:\Users\kufa6\OneDrive\Desktop\gestorApp\gestorApp\dominio\obj\Debug\dominio.csproj.AssemblyReference.cache
+C:\Users\kufa6\OneDrive\Desktop\gestorApp\gestorApp\dominio\obj\Debug\dominio.csproj.CoreCompileInputs.cache
+C:\Users\kufa6\OneDrive\Desktop\gestorApp\gestorApp\dominio\bin\Debug\dominio.dll
+C:\Users\kufa6\OneDrive\Desktop\gestorApp\gestorApp\dominio\bin\Debug\dominio.pdb
+C:\Users\kufa6\OneDrive\Desktop\gestorApp\gestorApp\dominio\obj\Debug\dominio.dll
+C:\Users\kufa6\OneDrive\Desktop\gestorApp\gestorApp\dominio\obj\Debug\dominio.pdb
